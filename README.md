@@ -1,7 +1,15 @@
 # vadzim-dev.github.io
 
-My personal website: https://vadzim-dev.github.io
+My personal website. [Open the site](https://vadzim-dev.github.io)
 
-Written in plain HTML, CSS and JavaScript. There is a small terminal on the page (type `help`), a light and dark theme, and a chess section that loads my rating from chess.com.
+## What's on it
 
-To run it, open `index.html` in a browser.
+- A small terminal, type `help` to see the commands
+- A chess section that loads my rating from the chess.com API
+- Light and dark theme
+
+Plain HTML, CSS and JavaScript.
+
+## Run it
+
+No build step, just open `index.html` in a browser.
